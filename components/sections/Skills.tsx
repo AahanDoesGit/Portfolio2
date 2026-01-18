@@ -5,32 +5,17 @@ import { useInView } from 'framer-motion';
 import { useRef } from 'react';
 
 const skillsData = {
-    'Languages & Tools': [
+    'Core Skills': [
         'Python',
-        'SQL',
-        'C++',
-        'Java',
-        'TypeScript',
-        'JavaScript',
-        'Git',
-        'Docker'
+        'Machine Learning',
+        'AI Development',
+        'Prompt Engineering'
     ],
-    'Frameworks & Libraries': [
-        'React',
-        'Node.js',
-        'Express.js',
-        'Flask',
-        'Bootstrap',
-        'jQuery',
-        'TailwindCSS',
-        'Framer Motion',
-        'GSAP'
-    ],
-    'Core CS Concepts': [
-        'DBMS',
-        'DSA',
-        'Operating Systems',
-        'System Design'
+    'Applied Skills': [
+        'AI APIs',
+        'Model Experimentation',
+        'Data Handling',
+        'Automation'
     ]
 };
 
@@ -63,10 +48,7 @@ export default function Skills() {
                             <div className="mb-6">
                                 <p className="text-xs text-gray-500 uppercase tracking-widest mb-3">(ABOUT ME)</p>
                                 <p className="text-gray-400 leading-relaxed">
-                                    I am a passionate Software Engineer with a knack for building full-stack web applications
-                                    using modern technologies like Next.js and Tailwind CSS. My journey in tech began with a
-                                    curiosity for solving real-world problems through code, and it has evolved into a career
-                                    focused on creating impactful digital solutions.
+                                    Prenit Raj focuses on building practical AI systems rather than theoretical demos. He enjoys experimenting with machine learning models, refining prompts, and developing tools that make AI systems more controllable, efficient, and useful.
                                 </p>
                             </div>
                         </div>
@@ -82,7 +64,7 @@ export default function Skills() {
                             <h3 className="text-4xl md:text-5xl font-bold mb-8">Skills</h3>
                         </div>
 
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                             {Object.entries(skillsData).map(([category, skills], categoryIndex) => (
                                 <motion.div
                                     key={category}
@@ -107,20 +89,7 @@ export default function Skills() {
                             ))}
                         </div>
 
-                        {/* Additional Info */}
-                        <motion.div
-                            initial={{ opacity: 0, y: 20 }}
-                            animate={isInView ? { opacity: 1, y: 0 } : {}}
-                            transition={{ duration: 0.6, delay: 0.6 }}
-                            className="mt-12 pt-8 border-t border-white/10"
-                        >
-                            <h4 className="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">
-                                Embedded Systems
-                            </h4>
-                            <p className="text-gray-300 text-sm leading-relaxed">
-                                Raspberry Pi, LattePanda, Embedded Linux - Building IoT solutions and hardware-integrated applications
-                            </p>
-                        </motion.div>
+                        {/* Additional Info Removed */}
                     </motion.div>
                 </div>
             </div>

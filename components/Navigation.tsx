@@ -55,7 +55,7 @@ export default function Navigation() {
                         onClick={(e) => handleClick(e, '#hero')}
                         className="text-xl font-bold tracking-tight hover:text-gray-300 transition-colors"
                     >
-                        AS
+                        PR
                     </a>
 
                     {/* Desktop Navigation */}

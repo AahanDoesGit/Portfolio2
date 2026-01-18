@@ -19,7 +19,7 @@ export default function Hero() {
         <section ref={containerRef} id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden px-6 pt-20">
             {/* Background Marquee */}
             <div className="absolute inset-0 flex items-center justify-center">
-                <Marquee text="AAHAN SHARMA" className="w-full" />
+                <Marquee text="PRENIT RAJ" className="w-full" />
             </div>
 
             {/* Main Content */}
@@ -28,7 +28,7 @@ export default function Hero() {
                     {/* Name - Staggered Reveal */}
                     <div className="mb-6 flex flex-col items-center">
                         <TextReveal className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[1.1]">
-                            Aahan Sharma
+                            Prenit Raj
                         </TextReveal>
                     </div>
 
@@ -40,7 +40,7 @@ export default function Hero() {
                         className="mb-8"
                     >
                         <h2 className="text-xl md:text-2xl lg:text-3xl text-gray-400 font-light">
-                            Computer Science Student | Software & Embedded Systems Developer
+                            AI Developer | Machine Learning Engineer | Prompt Engineer
                         </h2>
                     </motion.div>
 
@@ -51,8 +51,7 @@ export default function Hero() {
                         transition={{ duration: 0.8, delay: 0.6 }}
                     >
                         <p className="text-base md:text-lg text-gray-300 mb-12 max-w-2xl mx-auto leading-relaxed">
-                            I&apos;m a Computer Science student who enjoys building software that interacts with real hardware.
-                            I work across web development, backend systems, and embedded boards like Raspberry Pi and LattePanda.
+                            I work on building and experimenting with AI systems that turn ideas into working solutions. My focus is on machine learning, applied AI development, and crafting high-quality prompts that make large language models more reliable and useful.
                         </p>
                     </motion.div>
 
@@ -72,8 +71,8 @@ export default function Hero() {
 
                         <div className="flex items-center gap-2">
                             <span className="relative flex h-3 w-3">
-                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                                <span className="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+                                <span className="relative inline-flex rounded-full h-3 w-3 bg-cyan-500"></span>
                             </span>
                             <span className="text-sm text-gray-400">Available for opportunities</span>
                         </div>

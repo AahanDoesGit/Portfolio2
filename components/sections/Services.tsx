@@ -8,21 +8,21 @@ import { Marquee } from '@/components/ui/Marquee';
 const services = [
     {
         number: '01',
-        title: 'Full-Stack Development',
-        description: 'From frontend interactions to backend APIs, I build complete web solutions. I work with modern stacks to deliver apps that are scalable, maintainable, and ready for real-world users.',
-        skills: ['React, Node.js, Express.js', 'REST APIs, Firebase, Docker', 'Git, GitHub, Postman']
+        title: 'AI & Machine Learning Development',
+        description: 'I develop and experiment with machine learning models and AI-driven features, focusing on practical applications and real-world problem solving.',
+        skills: ['Python, PyTorch', 'Scikit-learn, Pandas', 'Model Training']
     },
     {
         number: '02',
-        title: 'UI/UX & Frontend',
-        description: 'Design is more than looks — it\'s about clarity and connection. I design and develop clean, responsive interfaces that feel intuitive and deliver a great user experience.',
-        skills: ['HTML, CSS, JavaScript', 'React, Tailwind CSS', 'Responsive Design, Accessibility']
+        title: 'AI Applications & Systems',
+        description: 'I build AI-powered applications by integrating models, APIs, and intelligent workflows into usable systems and tools.',
+        skills: ['OpenAI API, LangChain', 'Next.js, React', 'Vector Databases']
     },
     {
         number: '03',
-        title: 'Embedded Systems',
-        description: 'Building software that interacts with hardware. I work with Raspberry Pi, LattePanda, and other embedded boards to create IoT solutions and hardware-integrated applications.',
-        skills: ['Raspberry Pi, LattePanda', 'Embedded Linux, Python', 'Sensor Integration, GPIO']
+        title: 'Prompt Engineering & Optimization',
+        description: 'I design, test, and refine prompts to improve AI behavior, reliability, and output quality across different use cases.',
+        skills: ['Prompt Design', 'LLM Evaluation', 'Workflow Optimization']
     }
 ];
 
@@ -33,7 +33,7 @@ export default function Services() {
         <section ref={containerRef} id="services" className="min-h-screen py-20 px-6 relative overflow-hidden">
             {/* Background Marquee */}
             <div className="absolute top-0 left-0 right-0 mt-20">
-                <Marquee text="AAHAN SHARMA" className="w-full" />
+                <Marquee text="PRENIT RAJ" className="w-full" />
             </div>
 
             <div className="max-w-7xl mx-auto relative z-10">
@@ -52,9 +52,8 @@ export default function Services() {
                             transition={{ duration: 0.6, delay: 0.2 }}
                             className="text-base md:text-lg text-gray-300 max-w-2xl leading-relaxed"
                         >
-                            I specialize in building full-stack web applications that are fast, reliable, and user-friendly.
-                            With a solid foundation in both frontend and backend technologies, I help bring ideas to life whether
-                            it&apos;s for a business, a startup, or a product team.
+                            I specialize in building AI-powered applications that are intelligent, reliable, and user-friendly.
+                            With a focus on machine learning and prompt engineering, I help bring innovative ideas to life.
                         </motion.p>
                     </div>
                 </div>

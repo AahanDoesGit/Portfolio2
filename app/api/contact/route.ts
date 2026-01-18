@@ -38,8 +38,8 @@ export async function POST(request: NextRequest) {
         // Example with Resend:
         // const resend = new Resend(process.env.RESEND_API_KEY);
         // await resend.emails.send({
-        //   from: 'portfolio@zunedaalim.com',
-        //   to: 'your-email@example.com',
+        //   from: 'portfolio@prenitworkshop.com',
+        //   to: 'prenitworkshop@gmail.com',
         //   subject: `New Contact Form Submission from ${name}`,
         //   html: `
         //     <h2>New Contact Form Submission</h2>

@@ -1,4 +1,4 @@
-# Aahan Sharma - Portfolio
+# Prenit Raj - Portfolio
 
 A modern, high-performance portfolio website built with Next.js 15, Tailwind CSS, and Framer Motion.
 

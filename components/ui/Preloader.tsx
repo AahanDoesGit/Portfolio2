@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 
 export default function Preloader() {
     const [index, setIndex] = useState(0);
-    const words = ["Developer", "Designer", "Creator", "Aahan Sharma"];
+    const words = ["Developer", "Engineer", "Creator", "Prenit Raj"];
 
     useEffect(() => {
         if (index == words.length - 1) return;

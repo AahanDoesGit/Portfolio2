@@ -9,20 +9,20 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-    title: "Aahan Sharma | Computer Science Student & Developer",
-    description: "Computer Science student specializing in software development and embedded systems. Building web applications, backend systems, and working with Raspberry Pi and LattePanda.",
-    keywords: ["Aahan Sharma", "Computer Science", "Software Developer", "Embedded Systems", "Web Development", "React", "Node.js", "Raspberry Pi"],
-    authors: [{ name: "Aahan Sharma" }],
+    title: "Prenit Raj | AI Developer & Machine Learning Engineer",
+    description: "AI Developer specializing in building practical AI systems, machine learning models, and prompt engineering solutions.",
+    keywords: ["Prenit Raj", "AI Developer", "Machine Learning Engineer", "Prompt Engineer", "Python", "LLM", "Artificial Intelligence"],
+    authors: [{ name: "Prenit Raj" }],
     openGraph: {
-        title: "Aahan Sharma | Computer Science Student & Developer",
-        description: "Computer Science student specializing in software development and embedded systems.",
+        title: "Prenit Raj | AI Developer & Machine Learning Engineer",
+        description: "AI Developer specializing in building practical AI systems, machine learning models, and prompt engineering solutions.",
         type: "website",
         locale: "en_US",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Aahan Sharma | Computer Science Student & Developer",
-        description: "Computer Science student specializing in software development and embedded systems.",
+        title: "Prenit Raj | AI Developer & Machine Learning Engineer",
+        description: "AI Developer specializing in building practical AI systems, machine learning models, and prompt engineering solutions.",
     },
     robots: {
         index: true,
